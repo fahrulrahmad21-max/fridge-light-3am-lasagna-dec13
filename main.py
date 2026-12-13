@@ -12,7 +12,7 @@ SCENE = "3 a.m.: he's eating cold lasagna,"
 EXCUSE = "whispering 'just checking it's still good'"
 BLAME = "at breakfast he'll blame the cat, who is somehow also wearing sauce."
 
-# Join the beats: a space after the scene, an em dash before the blame.
+# Join the beats: a space after the scene, an em dash before the morning blame.
 LINE = f"{SCENE} {EXCUSE} — {BLAME}"
 
 MAX_CHARS = 160
